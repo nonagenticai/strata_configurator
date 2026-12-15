@@ -6,7 +6,7 @@ license.workspace = true
 description = "HTTP backend for strata-configurator"
 
 [dependencies]
-anyhow = "=1.0.104"
+anyhow = "=1.0.105"
 axum = "=0.8.9"
 base64 = "=0.22.1"
 configurator-core = { path = "../configurator-core" }
