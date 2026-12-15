@@ -1,0 +1,11 @@
+version: 2
+
+# The workspace lockfile is Cargo.lock at the repository root. Without this entry
+# Dependabot treats crates/configurator-api as a standalone manifest with no lockfile
+# and its rsa security update fails: "Dependabot can't update vulnerable dependencies
+# for projects without a lockfile ... as the currently installed version is unknown".
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule: { interval: weekly, day: monday }
+    open-pull-requests-limit: 5
